@@ -8,5 +8,35 @@
     "usagePercent": 64,
     "status": "active",
     "rawText": ""
+  },
+  {
+    "code": "YOUTUBEDEC221420",
+    "platform": "",
+    "discount": "22%",
+    "maxDiscount": "100k",
+    "minimumOrder": "",
+    "usagePercent": 28,
+    "status": "active",
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC221420\nCòn lượt\nGiảm 22% tối đa 100k đơn từ 150k\n28% đã dùng"
+  },
+  {
+    "code": "YOUTUBEDEC201420",
+    "platform": "",
+    "discount": "22%",
+    "maxDiscount": "",
+    "minimumOrder": "",
+    "usagePercent": 33,
+    "status": "active",
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC201420\nCòn lượt\nGiảm 22% tối đa 2tr đơn từ 500k\n33% đã dùng"
+  },
+  {
+    "code": "METAPARDEC221420",
+    "platform": "",
+    "discount": "22%",
+    "maxDiscount": "300k",
+    "minimumOrder": "",
+    "usagePercent": 42,
+    "status": "active",
+    "rawText": "GIẢM\n22%\nFACEBOOK\nMETAPARDEC221420\nCòn lượt\nGiảm 22% tối đa 300k đơn từ 50k\n42% đã dùng"
   }
 ]
