@@ -10,13 +10,23 @@
     "rawText": ""
   },
   {
+    "code": "YOUTUBEDEC222127",
+    "platform": "",
+    "discount": "22%",
+    "maxDiscount": "100k",
+    "minimumOrder": "",
+    "usagePercent": 80,
+    "status": "active",
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC222127\nCòn lượt\nGiảm 22% tối đa 100k đơn từ 150k\n80% đã dùng"
+  },
+  {
     "code": "YOUTUBEDEC202127",
     "platform": "",
     "discount": "22%",
     "maxDiscount": "",
     "minimumOrder": "",
-    "usagePercent": 50,
+    "usagePercent": 41,
     "status": "active",
-    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC202127\nCòn lượt\nGiảm 22% tối đa 3tr đơn từ 500k\n50% đã dùng"
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC202127\nCòn lượt\nGiảm 22% tối đa 3tr đơn từ 500k\n41% đã dùng"
   }
 ]
