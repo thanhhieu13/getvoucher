@@ -15,9 +15,9 @@
     "discount": "22%",
     "maxDiscount": "100k",
     "minimumOrder": "",
-    "usagePercent": 89,
+    "usagePercent": 83,
     "status": "active",
-    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC222127\nCòn lượt\nGiảm 22% tối đa 100k đơn từ 150k\n89% đã dùng"
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC222127\nCòn lượt\nGiảm 22% tối đa 100k đơn từ 150k\n83% đã dùng"
   },
   {
     "code": "YOUTUBEDEC202127",
@@ -25,9 +25,9 @@
     "discount": "22%",
     "maxDiscount": "",
     "minimumOrder": "",
-    "usagePercent": 49,
+    "usagePercent": 46,
     "status": "active",
-    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC202127\nCòn lượt\nGiảm 22% tối đa 3tr đơn từ 500k\n49% đã dùng"
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC202127\nCòn lượt\nGiảm 22% tối đa 3tr đơn từ 500k\n46% đã dùng"
   },
   {
     "code": "METAPARIGDDEC2227",
@@ -35,9 +35,9 @@
     "discount": "22%",
     "maxDiscount": "300k",
     "minimumOrder": "",
-    "usagePercent": 96,
+    "usagePercent": 93,
     "status": "active",
-    "rawText": "GIẢM\n22%\nINSTAGRAM\nMETAPARIGDDEC2227\nCòn lượt\nGiảm 22% tối đa 300k đơn từ 50k\n96% đã dùng"
+    "rawText": "GIẢM\n22%\nINSTAGRAM\nMETAPARIGDDEC2227\nCòn lượt\nGiảm 22% tối đa 300k đơn từ 50k\n93% đã dùng"
   },
   {
     "code": "METAPARDEC222127",
@@ -45,8 +45,8 @@
     "discount": "22%",
     "maxDiscount": "300k",
     "minimumOrder": "",
-    "usagePercent": 96,
+    "usagePercent": 93,
     "status": "active",
-    "rawText": "GIẢM\n22%\nFACEBOOK\nMETAPARDEC222127\nCòn lượt\nGiảm 22% tối đa 300k đơn từ 50k\n96% đã dùng"
+    "rawText": "GIẢM\n22%\nFACEBOOK\nMETAPARDEC222127\nCòn lượt\nGiảm 22% tối đa 300k đơn từ 50k\n93% đã dùng"
   }
 ]
