@@ -10,13 +10,23 @@
     "rawText": ""
   },
   {
-    "code": "METAPARDEC222831",
+    "code": "YOUTUBEDEC222831",
     "platform": "",
     "discount": "22%",
-    "maxDiscount": "300k",
+    "maxDiscount": "100k",
     "minimumOrder": "",
-    "usagePercent": 97,
+    "usagePercent": 93,
     "status": "active",
-    "rawText": "GIẢM\n22%\nFACEBOOK\nMETAPARDEC222831\nCòn lượt\nGiảm 22% tối đa 300k đơn từ 50k\n97% đã dùng"
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC222831\nCòn lượt\nGiảm 22% tối đa 100k đơn từ 150k\n93% đã dùng"
+  },
+  {
+    "code": "YOUTUBEDEC202831",
+    "platform": "",
+    "discount": "22%",
+    "maxDiscount": "",
+    "minimumOrder": "",
+    "usagePercent": 90,
+    "status": "active",
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEDEC202831\nCòn lượt\nGiảm 22% tối đa 3tr đơn từ 500k\n90% đã dùng"
   }
 ]
