@@ -15,9 +15,9 @@
     "discount": "22%",
     "maxDiscount": "100k",
     "minimumOrder": "",
-    "usagePercent": 74,
+    "usagePercent": 70,
     "status": "active",
-    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEJAN220110\nCòn lượt\nGiảm 22% tối đa 100k đơn từ 150k\n74% đã dùng"
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEJAN220110\nCòn lượt\nGiảm 22% tối đa 100k đơn từ 150k\n70% đã dùng"
   },
   {
     "code": "YOUTUBEJAN220110A",
@@ -25,18 +25,8 @@
     "discount": "22%",
     "maxDiscount": "",
     "minimumOrder": "",
-    "usagePercent": 84,
+    "usagePercent": 70,
     "status": "active",
-    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEJAN220110A\nCòn lượt\nGiảm 22% tối đa 3tr đơn từ 500k\n84% đã dùng"
-  },
-  {
-    "code": "METAPARJAN220110",
-    "platform": "",
-    "discount": "22%",
-    "maxDiscount": "300k",
-    "minimumOrder": "",
-    "usagePercent": 75,
-    "status": "active",
-    "rawText": "GIẢM\n22%\nFACEBOOK\nMETAPARJAN220110\nCòn lượt\nGiảm 22% tối đa 300k đơn từ 50k\n75% đã dùng"
+    "rawText": "GIẢM\n22%\nYOUTUBE\nYOUTUBEJAN220110A\nCòn lượt\nGiảm 22% tối đa 3tr đơn từ 500k\n70% đã dùng"
   }
 ]
